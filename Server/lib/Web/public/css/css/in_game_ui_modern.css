@@ -1,0 +1,337 @@
+/**
+ * Rule the words! KKuTu Online
+ * Modern In-Game UI Overhaul (실험용 별도 스타일시트)
+ *
+ * 적용 방법:
+ *   kkutu.pug의 block CSS 아래에 다음 줄을 추가하면 적용됩니다:
+ *   link(rel='stylesheet', href='/css/in_game_ui_modern.css')
+ *
+ * 특징:
+ *   - 다크 퍼플-핑크 네온 글래스모피즘 (Luo Design 아이덴티티 통일)
+ *   - 2005년 스타일 쪼리핑 얼굴 클립아트 현대화 및 제시어 가독성 극대화
+ *   - 내 턴 / 상대방 턴 시각 피드백 강화 (네온 펄스 입력창 및 플레이어 하이라이트)
+ *   - 부드러운 그라데이션 타이머 바, 세련된 콤보 및 라운드 뱃지
+ *   - 플레이어 카드(모레미, 점수, 상태) 입체적 카드 UI 개편
+ */
+
+/* ===================================================
+   1. 게임 보드 컨테이너 (.GameBox)
+   =================================================== */
+
+html:not([data-theme="original"]) .GameBox {
+	background: radial-gradient(
+		ellipse 100% 70% at 50% 15%,
+		rgba(124, 58, 237, 0.16) 0%,
+		rgba(219, 39, 119, 0.08) 45%,
+		rgba(15, 11, 21, 0.96) 80%
+	) !important;
+	border: 1px solid rgba(236, 72, 153, 0.22) !important;
+	border-radius: 24px !important;
+	box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+	position: relative;
+	overflow: hidden !important;
+}
+
+/* 상단 은은한 앰비언트 글로우 라인 */
+html:not([data-theme="original"]) .GameBox::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 10%;
+	right: 10%;
+	height: 1px;
+	background: linear-gradient(90deg, transparent, rgba(236, 72, 153, 0.6), rgba(139, 92, 246, 0.6), transparent);
+	pointer-events: none;
+	z-index: 10;
+}
+
+/* ===================================================
+   2. 제시어 & 쪼리핑 디스플레이 (.jjoriping, .jjo-display)
+   =================================================== */
+
+/* 쪼리핑 얼굴 클립아트: 모던하고 은은하게 페이드 */
+html:not([data-theme="original"]) .jjoriping .jjoObj {
+	opacity: 0.35;
+	filter: drop-shadow(0 0 8px rgba(236, 72, 153, 0.4));
+	transition: opacity 0.3s ease;
+}
+
+html:not([data-theme="original"]) .jjoriping:hover .jjoObj {
+	opacity: 0.6;
+}
+
+/* 제시어 디스플레이 바 */
+html:not([data-theme="original"]) .jjoDisplayBar {
+	position: relative;
+	z-index: 2;
+}
+
+/* 제시어 메인 카드 */
+html:not([data-theme="original"]) .jjo-display {
+	background: rgba(26, 20, 36, 0.85) !important;
+	border: 1px solid rgba(139, 92, 246, 0.35) !important;
+	border-radius: 20px 20px 0 0 !important;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+	color: #ffffff !important;
+	font-weight: 800 !important;
+	letter-spacing: -0.01em !important;
+	text-shadow: 0 0 14px rgba(236, 72, 153, 0.6) !important;
+	backdrop-filter: blur(12px) !important;
+	transition: all 0.25s ease;
+}
+
+/* 제시어 강조 글자 (앞 글자 / 끝 글자 등) */
+html:not([data-theme="original"]) .jjo-display label {
+	color: #f472b6 !important;
+	text-shadow: 0 0 16px rgba(236, 72, 153, 0.85), 0 0 6px #fff !important;
+}
+
+/* 글자 수 표시 뱃지 */
+html:not([data-theme="original"]) .jjo-display-word-length {
+	display: inline-block;
+	margin-left: 8px;
+	padding: 2px 8px;
+	border-radius: 9999px;
+	background: rgba(236, 72, 153, 0.2);
+	border: 1px solid rgba(236, 72, 153, 0.4);
+	color: #fbcfe8 !important;
+	font-size: 13px !important;
+	font-weight: 600 !important;
+	vertical-align: middle;
+}
+
+/* ===================================================
+   3. 게이지 바 (턴 시간, 라운드 시간)
+   =================================================== */
+
+/* 턴 시간 게이지 */
+html:not([data-theme="original"]) .jjo-turn-time {
+	height: 10px !important;
+	background: rgba(36, 28, 48, 0.9) !important;
+	border: 1px solid rgba(139, 92, 246, 0.25) !important;
+	border-radius: 0 0 14px 14px !important;
+	overflow: hidden !important;
+	box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.5) !important;
+}
+
+html:not([data-theme="original"]) .jjo-turn-time .graph-bar {
+	background: linear-gradient(90deg, #ec4899, #9333ea) !important;
+	border-radius: 0 0 12px 12px !important;
+	box-shadow: 0 0 12px rgba(236, 72, 153, 0.7) !important;
+	transition: none !important;
+}
+
+/* 라운드 전체 시간 게이지 */
+html:not([data-theme="original"]) .jjo-round-time {
+	height: 4px !important;
+	margin-top: 4px !important;
+	background: rgba(30, 22, 42, 0.6) !important;
+	border-radius: 9999px !important;
+	overflow: hidden !important;
+}
+
+html:not([data-theme="original"]) .jjo-round-time .graph-bar {
+	background: linear-gradient(90deg, #6366f1, #3b82f6) !important;
+	border-radius: 9999px !important;
+	box-shadow: 0 0 8px rgba(99, 102, 241, 0.5) !important;
+}
+
+/* ===================================================
+   4. 콤보(Chain) & 라운드(Rounds) 뱃지
+   =================================================== */
+
+/* 콤보 체인 인디케이터 */
+html:not([data-theme="original"]) .chain {
+	background-image: none !important;
+	background: rgba(28, 20, 40, 0.85) !important;
+	border: 1px solid rgba(236, 72, 153, 0.35) !important;
+	border-radius: 16px !important;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35) !important;
+	backdrop-filter: blur(8px) !important;
+	color: #fff !important;
+	font-weight: 800 !important;
+	letter-spacing: -0.02em !important;
+	padding: 12px !important;
+	height: auto !important;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+/* 라운드 카운터 */
+html:not([data-theme="original"]) .rounds {
+	color: var(--kk-text-sub) !important;
+	font-size: 13px !important;
+	font-weight: 600 !important;
+	letter-spacing: 0.05em !important;
+}
+
+html:not([data-theme="original"]) .rounds-current {
+	color: #f472b6 !important;
+	font-weight: 700 !important;
+	text-shadow: 0 0 10px rgba(244, 114, 182, 0.6) !important;
+}
+
+/* ===================================================
+   5. 단어 입력창 (#game-input, .game-input)
+   =================================================== */
+
+html:not([data-theme="original"]) .game-input {
+	background: transparent !important;
+	border: none !important;
+	box-shadow: none !important;
+	padding: 0 !important;
+}
+
+html:not([data-theme="original"]) #game-input {
+	height: 48px !important;
+	font-size: 18px !important;
+	font-weight: 600 !important;
+	letter-spacing: -0.01em !important;
+	border-radius: 9999px !important;
+	background: rgba(24, 18, 34, 0.9) !important;
+	border: 1.5px solid rgba(139, 92, 246, 0.35) !important;
+	color: #ffffff !important;
+	padding: 0 24px !important;
+	box-sizing: border-box !important;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+	backdrop-filter: blur(10px) !important;
+	transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+	outline: none !important;
+}
+
+/* 내 턴일 때 (입력 가능 상태): 시선 집중 네온 펄스 효과 */
+html:not([data-theme="original"]) #game-input:not([readonly]) {
+	border-color: #ec4899 !important;
+	background: rgba(34, 22, 48, 0.95) !important;
+	box-shadow: 0 0 24px rgba(236, 72, 153, 0.45), 0 0 6px rgba(244, 114, 182, 0.3), inset 0 0 12px rgba(236, 72, 153, 0.15) !important;
+	animation: modern-turn-pulse 2s ease-in-out infinite alternate !important;
+}
+
+@keyframes modern-turn-pulse {
+	0% {
+		border-color: #ec4899;
+		box-shadow: 0 0 20px rgba(236, 72, 153, 0.4);
+	}
+	100% {
+		border-color: #f472b6;
+		box-shadow: 0 0 32px rgba(244, 114, 182, 0.65), 0 0 10px rgba(236, 72, 153, 0.4);
+	}
+}
+
+/* 대기 중(상대 턴): 차분한 반투명 비활성 스타일 */
+html:not([data-theme="original"]) #game-input[readonly] {
+	opacity: 0.65;
+	border-color: rgba(255, 255, 255, 0.1) !important;
+	cursor: default;
+}
+
+html:not([data-theme="original"]) #game-input::placeholder {
+	color: rgba(242, 244, 246, 0.45) !important;
+	font-weight: 500;
+}
+
+/* ===================================================
+   6. 플레이어 카드 (.game-user)
+   =================================================== */
+
+html:not([data-theme="original"]) .game-user {
+	background: rgba(26, 20, 36, 0.75) !important;
+	border: 1.5px solid rgba(255, 255, 255, 0.08) !important;
+	border-radius: 18px !important;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35) !important;
+	backdrop-filter: blur(8px) !important;
+	transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+	overflow: hidden;
+}
+
+html:not([data-theme="original"]) .game-user:hover {
+	transform: translateY(-2px);
+	border-color: rgba(139, 92, 246, 0.35) !important;
+}
+
+/* 현재 턴인 플레이어 하이라이트 */
+html:not([data-theme="original"]) .game-user.game-user-current {
+	background: rgba(42, 24, 56, 0.85) !important;
+	border-color: #ec4899 !important;
+	box-shadow: 0 0 24px rgba(236, 72, 153, 0.5), inset 0 0 16px rgba(236, 72, 153, 0.15) !important;
+	transform: translateY(-3px) scale(1.02);
+	animation: none !important;
+}
+
+/* 폭탄/탈락 위기 플레이어 */
+html:not([data-theme="original"]) .game-user.game-user-bomb {
+	background: rgba(56, 20, 24, 0.85) !important;
+	border-color: #ef4444 !important;
+	box-shadow: 0 0 24px rgba(239, 68, 68, 0.55), inset 0 0 16px rgba(239, 68, 68, 0.2) !important;
+	animation: modern-bomb-pulse 1s ease-in-out infinite alternate !important;
+}
+
+@keyframes modern-bomb-pulse {
+	0% { border-color: #ef4444; }
+	100% { border-color: #f87171; box-shadow: 0 0 32px rgba(248, 113, 113, 0.7); }
+}
+
+/* 플레이어 아바타 (모레미) */
+html:not([data-theme="original"]) .game-user-image {
+	border-radius: 14px !important;
+	background: rgba(15, 11, 21, 0.5);
+	box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.5);
+	transition: transform 0.2s ease;
+}
+
+/* 닉네임 */
+html:not([data-theme="original"]) .game-user-name {
+	color: #f2f4f6 !important;
+	font-weight: 600 !important;
+	font-size: 14px !important;
+}
+
+/* 본인 닉네임 하이라이트 */
+html:not([data-theme="original"]) .game-user-my-name {
+	color: #f472b6 !important;
+	font-weight: 700 !important;
+}
+
+/* 점수 표시 */
+html:not([data-theme="original"]) .game-user-score {
+	color: #fa96ad !important;
+	font-weight: 800 !important;
+	letter-spacing: -0.02em !important;
+	text-shadow: 0 0 10px rgba(250, 150, 173, 0.45) !important;
+}
+
+/* ===================================================
+   7. 단어 히스토리 (.history-holder, .history-item)
+   =================================================== */
+
+html:not([data-theme="original"]) .history-item {
+	background: rgba(30, 22, 42, 0.8) !important;
+	border: 1px solid rgba(139, 92, 246, 0.25) !important;
+	border-radius: 12px !important;
+	color: #e2e8f0 !important;
+	font-size: 13px !important;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25) !important;
+	backdrop-filter: blur(6px) !important;
+	transition: all 0.2s ease;
+}
+
+html:not([data-theme="original"]) .history-item:hover {
+	background: rgba(42, 30, 60, 0.95) !important;
+	border-color: rgba(236, 72, 153, 0.4) !important;
+	transform: translateY(-1px);
+}
+
+/* 히스토리 주제 뱃지 */
+html:not([data-theme="original"]) .history-theme {
+	color: #f472b6 !important;
+	font-weight: 600 !important;
+}
+
+/* 히스토리 품사 뱃지 */
+html:not([data-theme="original"]) .history-class {
+	background: linear-gradient(135deg, #ec4899, #8b5cf6) !important;
+	border-radius: 6px !important;
+	padding: 1px 5px !important;
+	font-weight: 600 !important;
+}

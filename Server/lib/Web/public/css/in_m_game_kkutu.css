@@ -552,6 +552,9 @@ iframe{
 			.word-theme{ color: #8ACFFF; }
 				.word-theme::before{ content: "<"; }
 				.word-theme::after{ content: ">"; }
+			.word-latex{ margin: 0 2px; }
+				.word-latex .katex{ font-size: 1.05em; }
+				.word-latex-display{ display: block; margin: 4px 0; }
 	.game-input{
 		position: relative;
 		top: -190px;

@@ -1,0 +1,35 @@
+{
+  "MAIN_PORTS": [
+    19080
+  ],
+  "GAME_SERVER_HOST": "127.0.0.1",
+  "PG_HOST": "127.0.0.1",
+  "PG_PORT": 15437,
+  "PG_DATABASE": "YOUR_DATABASE",
+  "PG_USER": "YOUR_DATABASE_USER",
+  "PG_PASSWORD": "REPLACE_ON_SERVER",
+  "ADMIN": [],
+  "PASS": "REPLACE_ON_SERVER",
+  "IS_SECURED": false,
+  "SSL_OPTIONS": {},
+  "GOOGLE_RECAPTCHA_TO_GUEST": false,
+  "GOOGLE_RECAPTCHA_TO_USER": false,
+  "GOOGLE_RECAPTCHA_SITE_KEY": "REPLACE_ON_SERVER",
+  "GOOGLE_RECAPTCHA_SECRET_KEY": "REPLACE_ON_SERVER",
+  "USER_BLOCK_OPTIONS": {
+    "USE_MODULE": false,
+    "USE_X_FORWARDED_FOR": false
+  },
+  "KKUTUHOT_PATH": "",
+  "NICKNAME_LIMIT": {
+    "TERM": 0,
+    "REGEX": [
+      "[^가-힣a-zA-Z0-9 _-]",
+      "g"
+    ]
+  },
+  "REDIS_HOST": "127.0.0.1",
+  "REDIS_PORT": 16379,
+  "SEASON": 0,
+  "SEASON_PRE": 0
+}

@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "role": "peer",
+  "issuer": "chanu",
+  "audience": "kkutugameskorea-unified",
+  "authorityOrigin": "https://kkutugame.kr",
+  "peerOrigin": "https://chanukkutu.kro.kr",
+  "serverIndex": 1,
+  "capacity": 10,
+  "secretEnv": "KKUTU_UNIFIED_SECRET",
+  "sharedKey": "CONNET"
+}

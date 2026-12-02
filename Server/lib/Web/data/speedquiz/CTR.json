@@ -1,0 +1,306 @@
+[
+ {
+  "question": "일본의 화폐 단위는?",
+  "answer": "엔"
+ },
+ {
+  "question": "미국의 화폐 단위는?",
+  "answer": "달러"
+ },
+ {
+  "question": "영국의 화폐 단위는?",
+  "answer": "파운드"
+ },
+ {
+  "question": "중국의 화폐 단위는?",
+  "answer": "위안"
+ },
+ {
+  "question": "러시아의 화폐 단위는?",
+  "answer": "루블"
+ },
+ {
+  "question": "인도의 화폐 단위는?",
+  "answer": "루피"
+ },
+ {
+  "question": "스위스의 화폐 단위는?",
+  "answer": "프랑"
+ },
+ {
+  "question": "태국의 화폐 단위는?",
+  "answer": "바트"
+ },
+ {
+  "question": "베트남의 화폐 단위는?",
+  "answer": "동"
+ },
+ {
+  "question": "브라질의 화폐 단위는?",
+  "answer": "헤알"
+ },
+ {
+  "question": "멕시코의 화폐 단위는?",
+  "answer": "페소"
+ },
+ {
+  "question": "필리핀의 화폐 단위는?",
+  "answer": "페소"
+ },
+ {
+  "question": "터키의 화폐 단위는?",
+  "answer": "리라"
+ },
+ {
+  "question": "폴란드의 화폐 단위는?",
+  "answer": "즐로티"
+ },
+ {
+  "question": "체코의 화폐 단위는?",
+  "answer": "코루나"
+ },
+ {
+  "question": "헝가리의 화폐 단위는?",
+  "answer": "포린트"
+ },
+ {
+  "question": "스웨덴의 화폐 단위는?",
+  "answer": "크로나"
+ },
+ {
+  "question": "노르웨이의 화폐 단위는?",
+  "answer": "크로네"
+ },
+ {
+  "question": "덴마크의 화폐 단위는?",
+  "answer": "크로네"
+ },
+ {
+  "question": "남아프리카공화국의 화폐 단위는?",
+  "answer": "랜드"
+ },
+ {
+  "question": "사우디아라비아의 화폐 단위는?",
+  "answer": "리얄"
+ },
+ {
+  "question": "이스라엘의 화폐 단위는?",
+  "answer": "셰켈"
+ },
+ {
+  "question": "이집트의 화폐 단위는?",
+  "answer": "파운드"
+ },
+ {
+  "question": "몽골의 화폐 단위는?",
+  "answer": "투그릭"
+ },
+ {
+  "question": "인도네시아의 화폐 단위는?",
+  "answer": "루피아"
+ },
+ {
+  "question": "말레이시아의 화폐 단위는?",
+  "answer": "링깃"
+ },
+ {
+  "question": "대한민국의 화폐 단위는?",
+  "answer": "원"
+ },
+ {
+  "question": "캄보디아의 화폐 단위는?",
+  "answer": "리엘"
+ },
+ {
+  "question": "라오스의 화폐 단위는?",
+  "answer": "킵"
+ },
+ {
+  "question": "미얀마의 화폐 단위는?",
+  "answer": "짯"
+ },
+ {
+  "question": "파키스탄의 화폐 단위는?",
+  "answer": "루피"
+ },
+ {
+  "question": "방글라데시의 화폐 단위는?",
+  "answer": "타카"
+ },
+ {
+  "question": "네팔의 화폐 단위는?",
+  "answer": "루피"
+ },
+ {
+  "question": "이란의 화폐 단위는?",
+  "answer": "리알"
+ },
+ {
+  "question": "카자흐스탄의 화폐 단위는?",
+  "answer": "텡게"
+ },
+ {
+  "question": "아르헨티나의 화폐 단위는?",
+  "answer": "페소"
+ },
+ {
+  "question": "페루의 화폐 단위는?",
+  "answer": "솔"
+ },
+ {
+  "question": "쿠바의 화폐 단위는?",
+  "answer": "페소"
+ },
+ {
+  "question": "루마니아의 화폐 단위는?",
+  "answer": "레우"
+ },
+ {
+  "question": "불가리아의 화폐 단위는?",
+  "answer": "레프"
+ },
+ {
+  "question": "유럽연합(EU)의 공통 화폐 단위는?",
+  "answer": "유로"
+ },
+ {
+  "question": "조지아의 화폐 단위는?",
+  "answer": "라리",
+  "hard": true
+ },
+ {
+  "question": "아르메니아의 화폐 단위는?",
+  "answer": "드람",
+  "hard": true
+ },
+ {
+  "question": "아제르바이잔의 화폐 단위는?",
+  "answer": "마나트",
+  "hard": true
+ },
+ {
+  "question": "우즈베키스탄의 화폐 단위는?",
+  "answer": "숨",
+  "hard": true
+ },
+ {
+  "question": "부탄의 화폐 단위는?",
+  "answer": "눌트럼",
+  "hard": true
+ },
+ {
+  "question": "스리랑카의 화폐 단위는?",
+  "answer": "루피",
+  "hard": true
+ },
+ {
+  "question": "케냐의 화폐 단위는?",
+  "answer": "실링",
+  "hard": true
+ },
+ {
+  "question": "탄자니아의 화폐 단위는?",
+  "answer": "실링",
+  "hard": true
+ },
+ {
+  "question": "나이지리아의 화폐 단위는?",
+  "answer": "나이라",
+  "hard": true
+ },
+ {
+  "question": "가나의 화폐 단위는?",
+  "answer": "세디",
+  "hard": true
+ },
+ {
+  "question": "모로코의 화폐 단위는?",
+  "answer": "디르함",
+  "hard": true
+ },
+ {
+  "question": "아랍에미리트의 화폐 단위는?",
+  "answer": "디르함",
+  "hard": true
+ },
+ {
+  "question": "요르단의 화폐 단위는?",
+  "answer": "디나르",
+  "hard": true
+ },
+ {
+  "question": "쿠웨이트의 화폐 단위는?",
+  "answer": "디나르",
+  "hard": true
+ },
+ {
+  "question": "세르비아의 화폐 단위는?",
+  "answer": "디나르",
+  "hard": true
+ },
+ {
+  "question": "앙골라의 화폐 단위는?",
+  "answer": "콴자",
+  "hard": true
+ },
+ {
+  "question": "잠비아의 화폐 단위는?",
+  "answer": "콰차",
+  "hard": true
+ },
+ {
+  "question": "보츠와나의 화폐 단위는?",
+  "answer": "풀라",
+  "hard": true
+ },
+ {
+  "question": "과테말라의 화폐 단위는?",
+  "answer": "케찰",
+  "hard": true
+ },
+ {
+  "question": "온두라스의 화폐 단위는?",
+  "answer": "렘피라",
+  "hard": true
+ },
+ {
+  "question": "니카라과의 화폐 단위는?",
+  "answer": "코르도바",
+  "hard": true
+ },
+ {
+  "question": "파나마의 화폐 단위는?",
+  "answer": "발보아",
+  "hard": true
+ },
+ {
+  "question": "파라과이의 화폐 단위는?",
+  "answer": "과라니",
+  "hard": true
+ },
+ {
+  "question": "볼리비아의 화폐 단위는?",
+  "answer": "볼리비아노",
+  "hard": true
+ },
+ {
+  "question": "베네수엘라의 화폐 단위는?",
+  "answer": "볼리바르",
+  "hard": true
+ },
+ {
+  "question": "아프가니스탄의 화폐 단위는?",
+  "answer": "아프가니",
+  "hard": true
+ },
+ {
+  "question": "알바니아의 화폐 단위는?",
+  "answer": "렉",
+  "hard": true
+ },
+ {
+  "question": "마카오의 화폐 단위는?",
+  "answer": "파타카",
+  "hard": true
+ }
+]

@@ -1,0 +1,352 @@
+[
+ {
+  "question": "'사과'을(를) 영어로 하면?",
+  "answer": "apple"
+ },
+ {
+  "question": "'바나나'을(를) 영어로 하면?",
+  "answer": "banana"
+ },
+ {
+  "question": "'학교'을(를) 영어로 하면?",
+  "answer": "school"
+ },
+ {
+  "question": "'책'을(를) 영어로 하면?",
+  "answer": "book"
+ },
+ {
+  "question": "'물'을(를) 영어로 하면?",
+  "answer": "water"
+ },
+ {
+  "question": "'불'을(를) 영어로 하면?",
+  "answer": "fire"
+ },
+ {
+  "question": "'나무'을(를) 영어로 하면?",
+  "answer": "tree"
+ },
+ {
+  "question": "'꽃'을(를) 영어로 하면?",
+  "answer": "flower"
+ },
+ {
+  "question": "'하늘'을(를) 영어로 하면?",
+  "answer": "sky"
+ },
+ {
+  "question": "'바다'을(를) 영어로 하면?",
+  "answer": "sea"
+ },
+ {
+  "question": "'강'을(를) 영어로 하면?",
+  "answer": "river"
+ },
+ {
+  "question": "'산'을(를) 영어로 하면?",
+  "answer": "mountain"
+ },
+ {
+  "question": "'고양이'을(를) 영어로 하면?",
+  "answer": "cat"
+ },
+ {
+  "question": "'강아지'을(를) 영어로 하면?",
+  "answer": "dog"
+ },
+ {
+  "question": "'새'을(를) 영어로 하면?",
+  "answer": "bird"
+ },
+ {
+  "question": "'물고기'을(를) 영어로 하면?",
+  "answer": "fish"
+ },
+ {
+  "question": "'친구'을(를) 영어로 하면?",
+  "answer": "friend"
+ },
+ {
+  "question": "'가족'을(를) 영어로 하면?",
+  "answer": "family"
+ },
+ {
+  "question": "'어머니'을(를) 영어로 하면?",
+  "answer": "mother"
+ },
+ {
+  "question": "'아버지'을(를) 영어로 하면?",
+  "answer": "father"
+ },
+ {
+  "question": "'선생님'을(를) 영어로 하면?",
+  "answer": "teacher"
+ },
+ {
+  "question": "'학생'을(를) 영어로 하면?",
+  "answer": "student"
+ },
+ {
+  "question": "'의사'을(를) 영어로 하면?",
+  "answer": "doctor"
+ },
+ {
+  "question": "'컴퓨터'을(를) 영어로 하면?",
+  "answer": "computer"
+ },
+ {
+  "question": "'전화'을(를) 영어로 하면?",
+  "answer": "telephone"
+ },
+ {
+  "question": "'자동차'을(를) 영어로 하면?",
+  "answer": "car"
+ },
+ {
+  "question": "'기차'을(를) 영어로 하면?",
+  "answer": "train"
+ },
+ {
+  "question": "'비행기'을(를) 영어로 하면?",
+  "answer": "airplane"
+ },
+ {
+  "question": "'자전거'을(를) 영어로 하면?",
+  "answer": "bicycle"
+ },
+ {
+  "question": "'집'을(를) 영어로 하면?",
+  "answer": "house"
+ },
+ {
+  "question": "'문'을(를) 영어로 하면?",
+  "answer": "door"
+ },
+ {
+  "question": "'창문'을(를) 영어로 하면?",
+  "answer": "window"
+ },
+ {
+  "question": "'의자'을(를) 영어로 하면?",
+  "answer": "chair"
+ },
+ {
+  "question": "'책상'을(를) 영어로 하면?",
+  "answer": "desk"
+ },
+ {
+  "question": "'시계'을(를) 영어로 하면?",
+  "answer": "clock"
+ },
+ {
+  "question": "'음악'을(를) 영어로 하면?",
+  "answer": "music"
+ },
+ {
+  "question": "'영화'을(를) 영어로 하면?",
+  "answer": "movie"
+ },
+ {
+  "question": "'사랑'을(를) 영어로 하면?",
+  "answer": "love"
+ },
+ {
+  "question": "'행복'을(를) 영어로 하면?",
+  "answer": "happy"
+ },
+ {
+  "question": "'커피'을(를) 영어로 하면?",
+  "answer": "coffee"
+ },
+ {
+  "question": "'우유'을(를) 영어로 하면?",
+  "answer": "milk"
+ },
+ {
+  "question": "'빵'을(를) 영어로 하면?",
+  "answer": "bread"
+ },
+ {
+  "question": "'달걀'을(를) 영어로 하면?",
+  "answer": "egg"
+ },
+ {
+  "question": "'해'을(를) 영어로 하면?",
+  "answer": "sun"
+ },
+ {
+  "question": "'달'을(를) 영어로 하면?",
+  "answer": "moon"
+ },
+ {
+  "question": "'별'을(를) 영어로 하면?",
+  "answer": "star"
+ },
+ {
+  "question": "'눈'을(를) 영어로 하면?",
+  "answer": "snow"
+ },
+ {
+  "question": "'비'을(를) 영어로 하면?",
+  "answer": "rain"
+ },
+ {
+  "question": "'바람'을(를) 영어로 하면?",
+  "answer": "wind"
+ },
+ {
+  "question": "'구름'을(를) 영어로 하면?",
+  "answer": "cloud"
+ },
+ {
+  "question": "'도서관'을(를) 영어로 하면?",
+  "answer": "library",
+  "hard": true
+ },
+ {
+  "question": "'병원'을(를) 영어로 하면?",
+  "answer": "hospital",
+  "hard": true
+ },
+ {
+  "question": "'은행'을(를) 영어로 하면?",
+  "answer": "bank",
+  "hard": true
+ },
+ {
+  "question": "'우체국'을(를) 영어로 하면?",
+  "answer": "post office",
+  "hard": true
+ },
+ {
+  "question": "'경찰'을(를) 영어로 하면?",
+  "answer": "police",
+  "hard": true
+ },
+ {
+  "question": "'소방관'을(를) 영어로 하면?",
+  "answer": "firefighter",
+  "hard": true
+ },
+ {
+  "question": "'변호사'을(를) 영어로 하면?",
+  "answer": "lawyer",
+  "hard": true
+ },
+ {
+  "question": "'과학자'을(를) 영어로 하면?",
+  "answer": "scientist",
+  "hard": true
+ },
+ {
+  "question": "'도전'을(를) 영어로 하면?",
+  "answer": "challenge",
+  "hard": true
+ },
+ {
+  "question": "'기회'을(를) 영어로 하면?",
+  "answer": "opportunity",
+  "hard": true
+ },
+ {
+  "question": "'경험'을(를) 영어로 하면?",
+  "answer": "experience",
+  "hard": true
+ },
+ {
+  "question": "'환경'을(를) 영어로 하면?",
+  "answer": "environment",
+  "hard": true
+ },
+ {
+  "question": "'정부'을(를) 영어로 하면?",
+  "answer": "government",
+  "hard": true
+ },
+ {
+  "question": "'경제'을(를) 영어로 하면?",
+  "answer": "economy",
+  "hard": true
+ },
+ {
+  "question": "'역사'을(를) 영어로 하면?",
+  "answer": "history",
+  "hard": true
+ },
+ {
+  "question": "'문화'을(를) 영어로 하면?",
+  "answer": "culture",
+  "hard": true
+ },
+ {
+  "question": "'사회'을(를) 영어로 하면?",
+  "answer": "society",
+  "hard": true
+ },
+ {
+  "question": "'교육'을(를) 영어로 하면?",
+  "answer": "education",
+  "hard": true
+ },
+ {
+  "question": "'건강'을(를) 영어로 하면?",
+  "answer": "health",
+  "hard": true
+ },
+ {
+  "question": "'안전'을(를) 영어로 하면?",
+  "answer": "safety",
+  "hard": true
+ },
+ {
+  "question": "'자유'을(를) 영어로 하면?",
+  "answer": "freedom",
+  "hard": true
+ },
+ {
+  "question": "'평화'을(를) 영어로 하면?",
+  "answer": "peace",
+  "hard": true
+ },
+ {
+  "question": "'책임'을(를) 영어로 하면?",
+  "answer": "responsibility",
+  "hard": true
+ },
+ {
+  "question": "'결정'을(를) 영어로 하면?",
+  "answer": "decision",
+  "hard": true
+ },
+ {
+  "question": "'차이'을(를) 영어로 하면?",
+  "answer": "difference",
+  "hard": true
+ },
+ {
+  "question": "'중요한'을(를) 영어로 하면?",
+  "answer": "important",
+  "hard": true
+ },
+ {
+  "question": "'어려운'을(를) 영어로 하면?",
+  "answer": "difficult",
+  "hard": true
+ },
+ {
+  "question": "'아름다운'을(를) 영어로 하면?",
+  "answer": "beautiful",
+  "hard": true
+ },
+ {
+  "question": "'위험한'을(를) 영어로 하면?",
+  "answer": "dangerous",
+  "hard": true
+ },
+ {
+  "question": "'편리한'을(를) 영어로 하면?",
+  "answer": "convenient",
+  "hard": true
+ }
+]

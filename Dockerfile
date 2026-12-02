@@ -1,14 +1,14 @@
-FROM node:12
+FROM node:18
 
-WORKDIR /app
+WORKDIR /app/Server/lib
 
-COPY ./Server/setup.js ./Server/
-COPY ./Server/package*.json ./Server/
-COPY ./Server/lib/package*.json ./Server/lib/
-COPY ./Server/lib/ ./Server/lib/
+COPY ./settings.json /app/settings.json
+COPY ./language.json /app/language.json
+COPY ./Server/lib/package*.json ./
+RUN npm install
 
-RUN cd Server && node setup
+COPY ./Server/lib/ ./
+RUN npm run build:server && npm run build
 
-RUN cd Server/lib && npx grunt default pack
-
-WORKDIR /kkutu
+# 설정 파일(sub/global.json, sub/auth.json)은 이미지에 포함됩니다.
+# DB/Redis/게임서버 주소는 환경변수(PG_*, REDIS_*, GAME_SERVER_HOST)로 덮어쓸 수 있습니다.

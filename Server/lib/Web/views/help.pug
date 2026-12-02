@@ -24,7 +24,6 @@ mixin Img(name, w, h)
 		img(src=path)
 
 block JS
-	script(type='text/javascript', src='/js/jquery.js')
 	script(type='text/javascript', src='/js/in_game_kkutu_help.min.js')
 
 block CSS
@@ -32,7 +31,9 @@ block CSS
 
 block Middle
 	div#index
-		h4(style='text-align: center;') 목차
+		div#help-search
+			input#help-q(type='text', placeholder='제목·내용 검색', autocomplete='off', spellcheck='false', aria-label='도움말 검색')
+			button#help-clear(type='button', title='지우기 (Esc)', aria-label='검색어 지우기')
 		ol#list
 			li: label 소개
 			li
@@ -86,6 +87,7 @@ block Middle
 					li: label 두음법칙 금지
 					li: label 3글자
 					li: label 자유
+					li: label 기호
 					li: label 특수 단어 허용
 					li: label 힌트 없음
 					li: label 어려움
@@ -103,6 +105,7 @@ block Middle
 				label 기타
 				ul
 					li: label 한국어 데이터베이스
+		div#help-empty 검색 결과가 없습니다
 	div#contents
 		div#page-head
 		div.page-body#intro(style='display: block;')
@@ -111,7 +114,7 @@ block Middle
 				h3 Rule the Words! 차누끄투에 오신 것을 환영합니다.
 				h4 끄투에 대한 궁금한 점을 왼쪽 목차에서 골라 풀어 보세요.
 		div.page-body#box-c1
-			iframe(width=355, height=210, src="https://www.youtube.com/embed/d0e6Dfc_MJI", frameborder=0, allowfullscreen)
+			iframe(width=355, height=210, src="https://www.youtube.com/embed/hZcYtkYKyEM?si=SahD8ov_XeA2EwMA", frameborder=0, allowfullscreen)
 			h4(style='margin-bottom: 5px; text-align: center;') 동영상으로 끄투를 알아 보세요.
 			p
 				| <b>끄투</b>(KKuTu)는 한국어와 영어 단어를 이용하는 웹 실시간 온라인 게임이며,
@@ -484,17 +487,20 @@ block Middle
 				| 대신, 경험치와 핑은 획득할 수 없으며, 특수 공격을 막기 위해 특수 단어를 사용할 수 없습니다.
 		div.page-body#box-c4p19
 			p
-				| 일반 게임에서 사용할 수 없는 동사, 형용사 등의 특수한 단어를 사용할 수 있습니다.
+				| <b>기호</b>는 이모지, 한자, 일본어 등 일반적인 글자 외의 것을 사용 가능하게 만드는 규칙입니다.
 		div.page-body#box-c4p20
 			p
-				| 게임 유형 [자음퀴즈], [모음퀴즈], [스피드퀴즈]에서 힌트가 제공되지 않습니다.
+				| 일반 게임에서 사용할 수 없는 동사, 형용사 등의 특수한 단어를 사용할 수 있습니다.
 		div.page-body#box-c4p21
 			p
-				| 게임 유형 [스피드퀴즈]에서 기존에 출제되는 문제보다 더욱 어려운 문제가 출제됩니다.
+				| 게임 유형 [자음퀴즈], [모음퀴즈], [스피드퀴즈]에서 힌트가 제공되지 않습니다.
 		div.page-body#box-c4p22
 			p
-				| 게임이 진행 중인 방에 입장해 관전을 할 수 없도록 합니다.
+				| 게임 유형 [스피드퀴즈]에서 기존에 출제되는 문제보다 더욱 어려운 문제가 출제됩니다.
 		div.page-body#box-c4p23
+			p
+				| 게임이 진행 중인 방에 입장해 관전을 할 수 없도록 합니다.
+		div.page-body#box-c4p24
 			p
 				| 게임 유형 [한국어 워드스택]에서 기존 끝말잇기로 진행되는 방식에서 앞말잇기 방식으로 변경됩니다.
 		div.page-body#box-c5

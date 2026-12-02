@@ -1,0 +1,412 @@
+[
+ {
+  "question": "일본의 수도는?",
+  "answer": "도쿄"
+ },
+ {
+  "question": "중국의 수도는?",
+  "answer": "베이징"
+ },
+ {
+  "question": "미국의 수도는?",
+  "answer": "워싱턴"
+ },
+ {
+  "question": "영국의 수도는?",
+  "answer": "런던"
+ },
+ {
+  "question": "프랑스의 수도는?",
+  "answer": "파리"
+ },
+ {
+  "question": "독일의 수도는?",
+  "answer": "베를린"
+ },
+ {
+  "question": "이탈리아의 수도는?",
+  "answer": "로마"
+ },
+ {
+  "question": "스페인의 수도는?",
+  "answer": "마드리드"
+ },
+ {
+  "question": "러시아의 수도는?",
+  "answer": "모스크바"
+ },
+ {
+  "question": "캐나다의 수도는?",
+  "answer": "오타와"
+ },
+ {
+  "question": "호주의 수도는?",
+  "answer": "캔버라"
+ },
+ {
+  "question": "브라질의 수도는?",
+  "answer": "브라질리아"
+ },
+ {
+  "question": "이집트의 수도는?",
+  "answer": "카이로"
+ },
+ {
+  "question": "인도의 수도는?",
+  "answer": "뉴델리"
+ },
+ {
+  "question": "태국의 수도는?",
+  "answer": "방콕"
+ },
+ {
+  "question": "베트남의 수도는?",
+  "answer": "하노이"
+ },
+ {
+  "question": "필리핀의 수도는?",
+  "answer": "마닐라"
+ },
+ {
+  "question": "인도네시아의 수도는?",
+  "answer": "자카르타"
+ },
+ {
+  "question": "그리스의 수도는?",
+  "answer": "아테네"
+ },
+ {
+  "question": "포르투갈의 수도는?",
+  "answer": "리스본"
+ },
+ {
+  "question": "네덜란드의 수도는?",
+  "answer": "암스테르담"
+ },
+ {
+  "question": "스위스의 수도는?",
+  "answer": "베른"
+ },
+ {
+  "question": "오스트리아의 수도는?",
+  "answer": "빈"
+ },
+ {
+  "question": "터키의 수도는?",
+  "answer": "앙카라"
+ },
+ {
+  "question": "멕시코의 수도는?",
+  "answer": "멕시코시티"
+ },
+ {
+  "question": "아르헨티나의 수도는?",
+  "answer": "부에노스아이레스"
+ },
+ {
+  "question": "쿠바의 수도는?",
+  "answer": "아바나"
+ },
+ {
+  "question": "스웨덴의 수도는?",
+  "answer": "스톡홀름"
+ },
+ {
+  "question": "노르웨이의 수도는?",
+  "answer": "오슬로"
+ },
+ {
+  "question": "핀란드의 수도는?",
+  "answer": "헬싱키"
+ },
+ {
+  "question": "덴마크의 수도는?",
+  "answer": "코펜하겐"
+ },
+ {
+  "question": "폴란드의 수도는?",
+  "answer": "바르샤바"
+ },
+ {
+  "question": "헝가리의 수도는?",
+  "answer": "부다페스트"
+ },
+ {
+  "question": "체코의 수도는?",
+  "answer": "프라하"
+ },
+ {
+  "question": "아일랜드의 수도는?",
+  "answer": "더블린"
+ },
+ {
+  "question": "벨기에의 수도는?",
+  "answer": "브뤼셀"
+ },
+ {
+  "question": "북한의 수도는?",
+  "answer": "평양"
+ },
+ {
+  "question": "몽골의 수도는?",
+  "answer": "울란바토르"
+ },
+ {
+  "question": "사우디아라비아의 수도는?",
+  "answer": "리야드"
+ },
+ {
+  "question": "이란의 수도는?",
+  "answer": "테헤란"
+ },
+ {
+  "question": "이라크의 수도는?",
+  "answer": "바그다드"
+ },
+ {
+  "question": "네팔의 수도는?",
+  "answer": "카트만두"
+ },
+ {
+  "question": "말레이시아의 수도는?",
+  "answer": "쿠알라룸푸르"
+ },
+ {
+  "question": "파키스탄의 수도는?",
+  "answer": "이슬라마바드"
+ },
+ {
+  "question": "케냐의 수도는?",
+  "answer": "나이로비"
+ },
+ {
+  "question": "페루의 수도는?",
+  "answer": "리마"
+ },
+ {
+  "question": "칠레의 수도는?",
+  "answer": "산티아고"
+ },
+ {
+  "question": "콜롬비아의 수도는?",
+  "answer": "보고타"
+ },
+ {
+  "question": "뉴질랜드의 수도는?",
+  "answer": "웰링턴"
+ },
+ {
+  "question": "방글라데시의 수도는?",
+  "answer": "다카"
+ },
+ {
+  "question": "미얀마의 수도는?",
+  "answer": "네피도",
+  "hard": true
+ },
+ {
+  "question": "카자흐스탄의 수도는?",
+  "answer": "아스타나",
+  "hard": true
+ },
+ {
+  "question": "부탄의 수도는?",
+  "answer": "팀푸",
+  "hard": true
+ },
+ {
+  "question": "라오스의 수도는?",
+  "answer": "비엔티안",
+  "hard": true
+ },
+ {
+  "question": "캄보디아의 수도는?",
+  "answer": "프놈펜",
+  "hard": true
+ },
+ {
+  "question": "우즈베키스탄의 수도는?",
+  "answer": "타슈켄트",
+  "hard": true
+ },
+ {
+  "question": "아제르바이잔의 수도는?",
+  "answer": "바쿠",
+  "hard": true
+ },
+ {
+  "question": "조지아의 수도는?",
+  "answer": "트빌리시",
+  "hard": true
+ },
+ {
+  "question": "아르메니아의 수도는?",
+  "answer": "예레반",
+  "hard": true
+ },
+ {
+  "question": "나이지리아의 수도는?",
+  "answer": "아부자",
+  "hard": true
+ },
+ {
+  "question": "탄자니아의 수도는?",
+  "answer": "도도마",
+  "hard": true
+ },
+ {
+  "question": "가나의 수도는?",
+  "answer": "아크라",
+  "hard": true
+ },
+ {
+  "question": "모로코의 수도는?",
+  "answer": "라바트",
+  "hard": true
+ },
+ {
+  "question": "알제리의 수도는?",
+  "answer": "알제",
+  "hard": true
+ },
+ {
+  "question": "튀니지의 수도는?",
+  "answer": "튀니스",
+  "hard": true
+ },
+ {
+  "question": "리비아의 수도는?",
+  "answer": "트리폴리",
+  "hard": true
+ },
+ {
+  "question": "수단의 수도는?",
+  "answer": "하르툼",
+  "hard": true
+ },
+ {
+  "question": "우간다의 수도는?",
+  "answer": "캄팔라",
+  "hard": true
+ },
+ {
+  "question": "에콰도르의 수도는?",
+  "answer": "키토",
+  "hard": true
+ },
+ {
+  "question": "파라과이의 수도는?",
+  "answer": "아순시온",
+  "hard": true
+ },
+ {
+  "question": "우루과이의 수도는?",
+  "answer": "몬테비데오",
+  "hard": true
+ },
+ {
+  "question": "베네수엘라의 수도는?",
+  "answer": "카라카스",
+  "hard": true
+ },
+ {
+  "question": "크로아티아의 수도는?",
+  "answer": "자그레브",
+  "hard": true
+ },
+ {
+  "question": "세르비아의 수도는?",
+  "answer": "베오그라드",
+  "hard": true
+ },
+ {
+  "question": "불가리아의 수도는?",
+  "answer": "소피아",
+  "hard": true
+ },
+ {
+  "question": "루마니아의 수도는?",
+  "answer": "부쿠레슈티",
+  "hard": true
+ },
+ {
+  "question": "슬로바키아의 수도는?",
+  "answer": "브라티슬라바",
+  "hard": true
+ },
+ {
+  "question": "슬로베니아의 수도는?",
+  "answer": "류블랴나",
+  "hard": true
+ },
+ {
+  "question": "리투아니아의 수도는?",
+  "answer": "빌뉴스",
+  "hard": true
+ },
+ {
+  "question": "라트비아의 수도는?",
+  "answer": "리가",
+  "hard": true
+ },
+ {
+  "question": "에스토니아의 수도는?",
+  "answer": "탈린",
+  "hard": true
+ },
+ {
+  "question": "아이슬란드의 수도는?",
+  "answer": "레이캬비크",
+  "hard": true
+ },
+ {
+  "question": "벨라루스의 수도는?",
+  "answer": "민스크",
+  "hard": true
+ },
+ {
+  "question": "알바니아의 수도는?",
+  "answer": "티라나",
+  "hard": true
+ },
+ {
+  "question": "요르단의 수도는?",
+  "answer": "암만",
+  "hard": true
+ },
+ {
+  "question": "레바논의 수도는?",
+  "answer": "베이루트",
+  "hard": true
+ },
+ {
+  "question": "시리아의 수도는?",
+  "answer": "다마스쿠스",
+  "hard": true
+ },
+ {
+  "question": "아프가니스탄의 수도는?",
+  "answer": "카불",
+  "hard": true
+ },
+ {
+  "question": "카타르의 수도는?",
+  "answer": "도하",
+  "hard": true
+ },
+ {
+  "question": "아랍에미리트의 수도는?",
+  "answer": "아부다비",
+  "hard": true
+ },
+ {
+  "question": "오만의 수도는?",
+  "answer": "무스카트",
+  "hard": true
+ },
+ {
+  "question": "예멘의 수도는?",
+  "answer": "사나",
+  "hard": true
+ }
+]

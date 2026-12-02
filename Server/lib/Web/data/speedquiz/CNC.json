@@ -1,0 +1,277 @@
+[
+ {
+  "question": "한자어 學校의 음(독음)은?",
+  "answer": "학교"
+ },
+ {
+  "question": "한자어 先生의 음(독음)은?",
+  "answer": "선생"
+ },
+ {
+  "question": "한자어 大韓民國의 음(독음)은?",
+  "answer": "대한민국"
+ },
+ {
+  "question": "한자어 家族의 음(독음)은?",
+  "answer": "가족"
+ },
+ {
+  "question": "한자어 電話의 음(독음)은?",
+  "answer": "전화"
+ },
+ {
+  "question": "한자어 學生의 음(독음)은?",
+  "answer": "학생"
+ },
+ {
+  "question": "한자어 世界의 음(독음)은?",
+  "answer": "세계"
+ },
+ {
+  "question": "한자어 自然의 음(독음)은?",
+  "answer": "자연"
+ },
+ {
+  "question": "한자어 人生의 음(독음)은?",
+  "answer": "인생"
+ },
+ {
+  "question": "한자어 時間의 음(독음)은?",
+  "answer": "시간"
+ },
+ {
+  "question": "한자어 空氣의 음(독음)은?",
+  "answer": "공기"
+ },
+ {
+  "question": "한자어 運動의 음(독음)은?",
+  "answer": "운동"
+ },
+ {
+  "question": "한자어 音樂의 음(독음)은?",
+  "answer": "음악"
+ },
+ {
+  "question": "한자어 圖書館의 음(독음)은?",
+  "answer": "도서관"
+ },
+ {
+  "question": "한자어 銀行의 음(독음)은?",
+  "answer": "은행"
+ },
+ {
+  "question": "한자어 病院의 음(독음)은?",
+  "answer": "병원"
+ },
+ {
+  "question": "한자어 交通의 음(독음)은?",
+  "answer": "교통"
+ },
+ {
+  "question": "한자어 旅行의 음(독음)은?",
+  "answer": "여행"
+ },
+ {
+  "question": "한자어 約束의 음(독음)은?",
+  "answer": "약속"
+ },
+ {
+  "question": "한자어 幸福의 음(독음)은?",
+  "answer": "행복"
+ },
+ {
+  "question": "한자어 勇氣의 음(독음)은?",
+  "answer": "용기"
+ },
+ {
+  "question": "한자어 平和의 음(독음)은?",
+  "answer": "평화"
+ },
+ {
+  "question": "한자어 自由의 음(독음)은?",
+  "answer": "자유"
+ },
+ {
+  "question": "한자어 社會의 음(독음)은?",
+  "answer": "사회"
+ },
+ {
+  "question": "한자어 文化의 음(독음)은?",
+  "answer": "문화"
+ },
+ {
+  "question": "한자어 歷史의 음(독음)은?",
+  "answer": "역사"
+ },
+ {
+  "question": "한자어 科學의 음(독음)은?",
+  "answer": "과학"
+ },
+ {
+  "question": "한자어 數學의 음(독음)은?",
+  "answer": "수학"
+ },
+ {
+  "question": "한자어 經濟의 음(독음)은?",
+  "answer": "경제"
+ },
+ {
+  "question": "한자어 政治의 음(독음)은?",
+  "answer": "정치"
+ },
+ {
+  "question": "한자어 教室의 음(독음)은?",
+  "answer": "교실"
+ },
+ {
+  "question": "한자어 友情의 음(독음)은?",
+  "answer": "우정"
+ },
+ {
+  "question": "한자어 健康의 음(독음)은?",
+  "answer": "건강"
+ },
+ {
+  "question": "한자어 希望의 음(독음)은?",
+  "answer": "희망"
+ },
+ {
+  "question": "한자어 卒業의 음(독음)은?",
+  "answer": "졸업"
+ },
+ {
+  "question": "한자어 入學의 음(독음)은?",
+  "answer": "입학"
+ },
+ {
+  "question": "한자어 季節의 음(독음)은?",
+  "answer": "계절"
+ },
+ {
+  "question": "한자어 東西南北의 음(독음)은?",
+  "answer": "동서남북"
+ },
+ {
+  "question": "한자어 父母의 음(독음)은?",
+  "answer": "부모"
+ },
+ {
+  "question": "한자어 兄弟의 음(독음)은?",
+  "answer": "형제"
+ },
+ {
+  "question": "한자어 一石二鳥의 음(독음)은?",
+  "answer": "일석이조",
+  "hard": true
+ },
+ {
+  "question": "한자어 十中八九의 음(독음)은?",
+  "answer": "십중팔구",
+  "hard": true
+ },
+ {
+  "question": "한자어 溫故知新의 음(독음)은?",
+  "answer": "온고지신",
+  "hard": true
+ },
+ {
+  "question": "한자어 首丘初心의 음(독음)은?",
+  "answer": "수구초심",
+  "hard": true
+ },
+ {
+  "question": "한자어 山戰水戰의 음(독음)은?",
+  "answer": "산전수전",
+  "hard": true
+ },
+ {
+  "question": "한자어 自業自得의 음(독음)은?",
+  "answer": "자업자득",
+  "hard": true
+ },
+ {
+  "question": "한자어 因果應報의 음(독음)은?",
+  "answer": "인과응보",
+  "hard": true
+ },
+ {
+  "question": "한자어 結者解之의 음(독음)은?",
+  "answer": "결자해지",
+  "hard": true
+ },
+ {
+  "question": "한자어 塞翁之馬의 음(독음)은?",
+  "answer": "새옹지마",
+  "hard": true
+ },
+ {
+  "question": "한자어 見物生心의 음(독음)은?",
+  "answer": "견물생심",
+  "hard": true
+ },
+ {
+  "question": "한자어 以心傳心의 음(독음)은?",
+  "answer": "이심전심",
+  "hard": true
+ },
+ {
+  "question": "한자어 苦盡甘來의 음(독음)은?",
+  "answer": "고진감래",
+  "hard": true
+ },
+ {
+  "question": "한자어 我田引水의 음(독음)은?",
+  "answer": "아전인수",
+  "hard": true
+ },
+ {
+  "question": "한자어 他山之石의 음(독음)은?",
+  "answer": "타산지석",
+  "hard": true
+ },
+ {
+  "question": "한자어 前無後無의 음(독음)은?",
+  "answer": "전무후무",
+  "hard": true
+ },
+ {
+  "question": "한자어 走馬看山의 음(독음)은?",
+  "answer": "주마간산",
+  "hard": true
+ },
+ {
+  "question": "한자어 雪上加霜의 음(독음)은?",
+  "answer": "설상가상",
+  "hard": true
+ },
+ {
+  "question": "한자어 錦上添花의 음(독음)은?",
+  "answer": "금상첨화",
+  "hard": true
+ },
+ {
+  "question": "한자어 事必歸正의 음(독음)은?",
+  "answer": "사필귀정",
+  "hard": true
+ },
+ {
+  "question": "한자어 天高馬肥의 음(독음)은?",
+  "answer": "천고마비",
+  "hard": true
+ },
+ {
+  "question": "한자어 百戰百勝의 음(독음)은?",
+  "answer": "백전백승",
+  "hard": true
+ },
+ {
+  "question": "한자어 龍頭蛇尾의 음(독음)은?",
+  "answer": "용두사미",
+  "hard": true
+ },
+ {
+  "question": "한자어 名不虛傳의 음(독음)은?",
+  "answer": "명불허전",
+  "hard": true
+ }
+]

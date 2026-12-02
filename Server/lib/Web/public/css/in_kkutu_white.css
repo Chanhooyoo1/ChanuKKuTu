@@ -1,0 +1,163 @@
+/**
+ * Rule the words! KKuTu Online — WHITE (LIGHT) THEME (Luo Design)
+ *
+ * '화이트모드'일 때만 in_kkutu.css(다크) 뒤에 덧씌워 로드됩니다.
+ * 다크 파일의 Luo 레이어가 --ld-* 토큰으로 색을 쓰므로, 여기서는
+ *   1) 토큰을 Luo 라이트 팔레트(grey / violet)로 교체하고
+ *   2) 다크 본문에 하드코딩돼 있던 밝은 글자색 · 반투명 흰색만 보정합니다.
+ * 규칙: 카드 그림자 없음(흰 카드 vs grey-100 배경 대비), 버튼 알약, 이모지 금지, 아이콘은 Mingcute.
+ *
+ * 수정 이력
+ *   - 예전 파일의 `.kkutu-menu button { color:#fff }` 는 연한 배경 위 흰 글자라 읽을 수 없었음 → 수정
+ *   - 모든 box-shadow 제거, 패널 배경을 불투명 흰색으로
+ */
+
+html[data-theme="light"], :root {
+	--ld-page: #f2f4f6;            /* ld-grey-100 */
+	--ld-surface: #ffffff;
+	--ld-surface-2: #f2f4f6;
+	--ld-surface-3: #e5e8eb;       /* ld-grey-200 */
+	--ld-line: #e5e8eb;
+	--ld-text: #191f28;            /* ld-grey-900 */
+	--ld-text-sub: #333d4b;        /* ld-grey-800 */
+	--ld-text-mute: #6b7684;       /* ld-grey-600 */
+	--ld-accent: #be185d;          /* 글자용 분홍: 흰 배경 대비 6:1 */
+	--ld-chip-bg: #ede9fe;         /* ld-violet-100 */
+	--ld-chip-fg: #5b21b6;
+	--ld-input-bg: #ffffff;
+	--ld-red: #e5484d;
+	--ld-green: #0f7a4d;
+	--bg-main: var(--ld-page);
+	--panel-bg: var(--ld-surface);
+}
+
+/* ─── 페이지 ─── */
+body {
+	color: var(--ld-text);
+	background-color: var(--ld-page) !important;
+	background-image:
+		radial-gradient(circle at 12% -5%, rgba(236, 72, 153, 0.10), transparent 42%),
+		radial-gradient(circle at 92% 105%, rgba(124, 58, 237, 0.12), transparent 46%) !important;
+	background-attachment: fixed;
+}
+#Loading { background-color: rgba(242, 244, 246, 0.85); color: var(--ld-text); }
+::selection { background: rgba(236, 72, 153, 0.28); color: #191f28; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* ─── 상단 도크 (글래스 허용 영역) ─── */
+#Top { background-color: rgba(255, 255, 255, 0.62); border-bottom: 1px solid var(--ld-line); }
+#Top .menu-btn, #Top .menu-sub-btn { color: var(--ld-text) !important; }
+
+/* ─── 카드: 그림자 없음 ─── */
+.Product, .dialog, .UserListBox, .RoomListBox, .ShopBox, .RoomBox, .GameBox, .MeBox, .ChatBox, .ADBox {
+	background: var(--ld-surface) !important;
+	border: 1px solid var(--ld-line) !important;
+	box-shadow: none !important;
+	color: var(--ld-text);
+}
+.product-title { background: var(--ld-surface-2) !important; color: var(--ld-text) !important; border-bottom-color: var(--ld-line); }
+.product-title i { color: #ec4899; }
+.dialog-head { color: var(--ld-text); background-color: var(--ld-surface-2) !important; border-bottom-color: var(--ld-line); }
+.dialog-bar h4 { color: var(--ld-accent); }
+.dialog-bar label { color: var(--ld-text); }
+.dialog-bar input, .dialog-bar select { background: #fff; color: var(--ld-text); border: 1px solid #cdd3da; }
+
+/* ─── 로비 탭 버튼 (이전 버전의 흰 글자 버그 수정) ─── */
+.kkutu-menu button { background: var(--ld-surface-2) !important; color: var(--ld-text-sub) !important; border: 1px solid var(--ld-line) !important; }
+.kkutu-menu button:hover { background: var(--ld-surface-3) !important; color: var(--ld-text) !important; }
+.kkutu-menu .toggled, .kkutu-menu button.toggled { background: var(--ld-chip-bg) !important; color: var(--ld-chip-fg) !important; border-color: transparent !important; }
+/* 메뉴 버튼(#NewRoomBtn 등)의 버튼별 그라데이션은 in_kkutu.css 를 그대로 따름 */
+
+/* ─── 방 목록 ─── */
+.rooms-item { background-color: var(--ld-surface); border: 1px solid var(--ld-line); box-shadow: none; }
+.rooms-item:hover { background-color: #fdf2f8; border-color: #ec4899; }
+.rooms-gaming { background-color: #fff4e5; }
+.rooms-gaming:hover { background-color: #ffeccc; }
+.rooms-create { background: transparent; }
+.rooms-create > div { color: var(--ld-text-sub); }
+.rooms-number { color: var(--ld-accent); border-right-color: var(--ld-line); }
+.rooms-title { color: var(--ld-text); }
+.rooms-limit { color: var(--ld-text-sub); }
+
+/* ─── 유저 · 프로필 ─── */
+.users-name { color: var(--ld-text); }
+.users-item:hover { background-color: var(--ld-surface-2); }
+.profile-tag, .profile-score-text { color: var(--ld-text-mute); }
+
+/* ─── 대기실 ─── */
+.team-selector { border-right-color: var(--ld-line); }
+.team-button { background: var(--ld-surface-2); color: var(--ld-text); }
+.team-0 { background-color: var(--ld-surface-2); }
+.room-user { background-color: var(--ld-surface-2); border: 1px solid var(--ld-line); box-shadow: none; }
+.room-user:hover { background-color: #fdf2f8 !important; border-color: #ec4899 !important; box-shadow: none !important; }
+
+/* ─── 게임 화면 ─── */
+.items, .chain, .rounds, .cw-q-head { color: var(--ld-text); text-shadow: none; }
+.rounds-current { color: var(--ld-accent); }
+.jjoDisplayBar { background-color: var(--ld-surface); border: 1.5px solid #ec4899; }
+.jjo-display { color: var(--ld-text); }
+.jjo-display-word-length { color: var(--ld-accent); }
+.jjo-turn-time, .jjo-round-time { background-color: var(--ld-surface-3); }
+.jjo-round-time { border-bottom-color: var(--ld-line); }
+.jjo-round-time .graph-bar { background: linear-gradient(145deg, #ffcc06, #ff7800); }
+.cw-bar { background-color: var(--ld-surface-3); }
+.cw-bar:hover { background-color: #d3d8de; }
+.cw-cell { box-shadow: none; border: 1px solid #cdd3da; }
+.bb-word { color: var(--ld-text); }
+.history-item { background-color: var(--ld-surface); color: var(--ld-text); border: 1px solid var(--ld-line); }
+.history-theme, .word-theme { color: var(--ld-accent); }
+.history-mean-c, .history-mean { color: var(--ld-text-mute); }
+.word-m3-head { color: var(--ld-text-sub); }
+.game-input { background-color: var(--ld-surface-2); }
+#game-input, #Talk { background: #fff; color: var(--ld-text); border: 1px solid #cdd3da; }
+.game-user { border-color: var(--ld-line); background-color: var(--ld-surface); box-shadow: none; }
+.game-user-current { background-color: #fdf2f8; border-color: #ec4899; }
+.game-user-bomb { background-color: #ffe5e6; border-color: var(--ld-red); }
+.game-user-name { color: var(--ld-text); }
+.game-user-score { color: var(--ld-accent); text-shadow: none; }
+
+/* ─── 결과 창 ─── */
+.result-board-item { background-color: var(--ld-surface-2); box-shadow: none; }
+.result-board-me { background-color: #fdf2f8; }
+.result-board-lvup, .result-me-score { color: var(--ld-accent); text-shadow: none; }
+.result-me { background: var(--ld-surface-2); border-color: var(--ld-line); }
+.result-me-money, .result-me-blog-head { color: var(--ld-text-sub); }
+.result-me-level-body, .result-me-score-text { color: var(--ld-text); text-shadow: none; }
+.result-me-blog-body { color: var(--ld-text-mute); }
+.result-me-gauge { background-color: var(--ld-surface-3); box-shadow: none; }
+.kick-vote-time { background-color: #ffe5e6; }
+
+/* ─── 내 정보 · 상점 · 합성 ─── */
+.bar-text, .my-stat-name { color: var(--ld-text); text-shadow: none; }
+.my-stat-record, .my-stat-ping { color: var(--ld-text-sub); }
+.my-level { color: var(--ld-accent); }
+.my-okg, .my-gauge { background-color: var(--ld-surface-3); }
+.category-filter { background-color: var(--ld-surface-2); color: var(--ld-text-sub); }
+.category-filter:hover { background-color: var(--ld-surface-3); }
+.category-filter.selected { color: #fff; }
+.dress-type { border-color: var(--ld-line); }
+.dress-item { border-color: var(--ld-line); background: var(--ld-surface); }
+.dress-equipped { box-shadow: none; }
+.dress-expl { color: var(--ld-text); }
+.dress-item-title, .dress-item-term { color: var(--ld-accent); }
+.dress-item-opts { border-top-color: var(--ld-line); }
+.item-opts-head { color: #8a5a00; }
+#cf-tray { border-bottom-color: var(--ld-line); }
+#cf-dict, #cf-cost { color: var(--ld-text); background-color: var(--ld-surface-2); }
+.cf-rew-item { border-bottom-color: var(--ld-line); }
+
+/* ─── 채팅 ─── */
+#Chat { background: transparent; }
+#Chat hr, #chat-log-board hr { border-bottom-color: var(--ld-line); }
+.chat-balloon { color: var(--ld-text); }
+.chat-balloon h4 { background-color: var(--ld-surface); border-color: var(--ld-line); color: var(--ld-text); }
+.chat-notice { background-color: #f3e8ff; }
+.chat-head { color: var(--ld-accent); }
+.chat-head:hover { background-color: var(--ld-surface-2); }
+.chat-body { color: var(--ld-text); }
+.chat-stamp { color: var(--ld-text-mute); }
+
+
+.jjo-turn-time .graph-bar {
+	background: linear-gradient(145deg, #69aaff, #3178ff);
+}

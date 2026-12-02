@@ -1,0 +1,21 @@
+{
+	"compilerOptions": {
+		"target": "ES2020",
+		"module": "ESNext",
+		"moduleResolution": "node",
+		"lib": ["ES2021", "DOM", "DOM.Iterable"],
+		"types": ["jquery"],
+		"strict": false,
+		"noImplicitAny": false,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		"isolatedModules": true
+	},
+	"include": [
+		"Web/client/**/*.ts",
+		"Web/client/**/*.d.ts",
+		"Web/client/**/*.vue",
+		"Web/lib/client-ambient.d.ts"
+	]
+}

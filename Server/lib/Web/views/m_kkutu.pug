@@ -41,11 +41,18 @@ block Subject
 	title= L('title')
 	
 block JS
+	//- 뜻(mean) 안의 \( ... \) / \[ ... \] LaTeX 수식을 렌더링하기 위한 KaTeX.
+	//- in_game_kkutu.js의 processWord/formMean에서 사용하므로 반드시 그보다 먼저 로드되어야 함.
+	link(rel='stylesheet', href='https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css', crossorigin='anonymous')
+	script(defer, src='https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js', crossorigin='anonymous')
 	script(type='text/javascript', src='/js/in_game_kkutu.js')
+	script(type='text/javascript', src='/js/wordbook.js')
 	script(src='https://www.google.com/recaptcha/api.js')
 	
 block CSS
 	link(rel='stylesheet', href='/css/in_game_kkutu_shop.css')
+	link(rel='stylesheet', href='/css/kkutu_fonts.css')
+	link(rel='stylesheet', href='/css/wordbook.css')
 	
 block Jungle
 	span#PUBLIC= PUBLIC ? "true" : undefined
@@ -81,6 +88,7 @@ block Middle
 		button#QuickRoomBtn.for-lobby(style='display: none; background-color: #B0D2F3;'): +FA('bolt')
 		//- button#ShopBtn.for-lobby(style='display: none; background-color: #B3E7B7;'): +FA('shopping-bag')
 		button#DictionaryBtn.for-lobby.for-master.for-normal.for-gaming(style='display: none; background-color: #73D07A;'): +FA('book')
+		button#WordbookBtn.for-lobby.for-master.for-normal.for-gaming(style='display: none; background-color: #A8D8F0;'): +FA('pencil-square-o')
 		//- button#WordPlusBtn.for-lobby.for-master.for-normal.for-gaming(style='display: none; background-color: #73D07A;')= L('wordPlus')
 		button#InviteBtn.for-master(style='display: none; background-color: #9FE669;'): +FA('envelope')
 		button#PracticeBtn.for-master.for-normal(style='display: none; background-color: #FCF5A9;'): +FA('plane')
@@ -89,11 +97,32 @@ block Middle
 		button#ExitBtn.for-master.for-normal.for-gaming(style='display: none; background-color: #FFADAD;'): +FA('times')
 		button#ReplayBtn.for-lobby(style='display: none; background-color: #D9FF82;'): +FA('video-camera')
 		button#LeaderboardBtn.for-lobby(style='display: none; background-color: #FFADD3;'): +FA('trophy')
-	+Dialog('SettingDiag', 300, 240, L('settingsText'))
+	+Dialog('SettingDiag', 300, 380, L('settingsText'))
 		div.dialog-bar
 			h4= L('mute')
 			+SettingOption('mute-bgm', L('bgm'))
 			+SettingOption('mute-effect', L('effect'))
+		div.dialog-bar
+			h4= L('selectfont')
+			select#font-select
+				option(value='default', selected) 기본 (나눔바른고딕)
+				option(value='gungsuh') 궁서
+				option(value='gulim') 굴림
+				option(value='batang') 바탕
+				option(value='hand') 손글씨
+				option(value='dotum') 돋움
+				option(value='gothic') 고딕
+			h4= L('fontsize')
+			select#font-size
+				option(value='0.8') 80%
+				option(value='0.9') 90%
+				option(value='1', selected) 100% (기본)
+				option(value='1.1') 110%
+				option(value='1.2') 120%
+				option(value='1.3') 130%
+				option(value='1.5') 150%
+			h4
+			+SettingOption('font-bold', L('fontBold'))
 		div.dialog-bar
 			h4= L('denyReq')
 			+SettingOption('deny-invite', L('denyInvite'))
@@ -203,7 +232,8 @@ block Middle
 				- locals.KO_THEME.concat(locals.KO_INJEONG).forEach(function(item){
 					- var name = "ko-pick-" + item;
 					- if(locals.IJP_EXCEPT.indexOf(item) != -1) return;
-					div(style='float: left; width: 100%;')
+					- var isExt = locals.KO_INJEONG.indexOf(item) != -1;
+					div(class=isExt ? 'ij-ext' : '', style='float: left; width: 100%;')
 						input(id=name, type='checkbox', style='width: auto;')
 						label(for=name)= LANG['theme_' + item]
 				- });
@@ -276,6 +306,11 @@ block Middle
 				- });
 			button#dict-search= L('SEARCH')
 			button#dict-injeong= L('injeongReq')
+	+Dialog('WordbookDiag', 300, 300, L('wordbook_title'))
+		textarea#wordbook-input(placeholder=L('wordbook_placeholder'), spellcheck='false')
+		div.dialog-bar.wordbook-bar
+			span#wordbook-status
+			button#wordbook-clear(type='button', style='width: 80px;')= L('wordbook_clear')
 	+Dialog('InviteDiag', 300, 420, L('invite'))
 		div.invite-board(style='height: 355px; overflow-y: scroll;')
 		div.dialog-bar.tail-button

@@ -1,0 +1,12 @@
+{
+	"compilerOptions": {
+		"target": "ES2017",
+		"module": "none",
+		"lib": ["ES2021", "DOM", "DOM.Iterable"],
+		"types": ["jquery"],
+		"strict": false,
+		"noImplicitAny": false,
+		"skipLibCheck": true,
+		"removeComments": false
+	}
+}

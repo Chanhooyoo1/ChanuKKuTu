@@ -1,0 +1,227 @@
+[
+ {
+  "question": "원소 기호 H의 원소 이름은?",
+  "answer": "수소"
+ },
+ {
+  "question": "원소 기호 He의 원소 이름은?",
+  "answer": "헬륨"
+ },
+ {
+  "question": "원소 기호 Li의 원소 이름은?",
+  "answer": "리튬"
+ },
+ {
+  "question": "원소 기호 C의 원소 이름은?",
+  "answer": "탄소"
+ },
+ {
+  "question": "원소 기호 N의 원소 이름은?",
+  "answer": "질소"
+ },
+ {
+  "question": "원소 기호 O의 원소 이름은?",
+  "answer": "산소"
+ },
+ {
+  "question": "원소 기호 Ne의 원소 이름은?",
+  "answer": "네온"
+ },
+ {
+  "question": "원소 기호 Na의 원소 이름은?",
+  "answer": "나트륨"
+ },
+ {
+  "question": "원소 기호 Mg의 원소 이름은?",
+  "answer": "마그네슘"
+ },
+ {
+  "question": "원소 기호 Al의 원소 이름은?",
+  "answer": "알루미늄"
+ },
+ {
+  "question": "원소 기호 Si의 원소 이름은?",
+  "answer": "규소"
+ },
+ {
+  "question": "원소 기호 P의 원소 이름은?",
+  "answer": "인"
+ },
+ {
+  "question": "원소 기호 S의 원소 이름은?",
+  "answer": "황"
+ },
+ {
+  "question": "원소 기호 Cl의 원소 이름은?",
+  "answer": "염소"
+ },
+ {
+  "question": "원소 기호 Ar의 원소 이름은?",
+  "answer": "아르곤"
+ },
+ {
+  "question": "원소 기호 K의 원소 이름은?",
+  "answer": "칼륨"
+ },
+ {
+  "question": "원소 기호 Ca의 원소 이름은?",
+  "answer": "칼슘"
+ },
+ {
+  "question": "원소 기호 Fe의 원소 이름은?",
+  "answer": "철"
+ },
+ {
+  "question": "원소 기호 Cu의 원소 이름은?",
+  "answer": "구리"
+ },
+ {
+  "question": "원소 기호 Zn의 원소 이름은?",
+  "answer": "아연"
+ },
+ {
+  "question": "원소 기호 Ag의 원소 이름은?",
+  "answer": "은"
+ },
+ {
+  "question": "원소 기호 Au의 원소 이름은?",
+  "answer": "금"
+ },
+ {
+  "question": "원소 기호 Hg의 원소 이름은?",
+  "answer": "수은"
+ },
+ {
+  "question": "원소 기호 Pb의 원소 이름은?",
+  "answer": "납"
+ },
+ {
+  "question": "원소 기호 Sn의 원소 이름은?",
+  "answer": "주석"
+ },
+ {
+  "question": "원소 기호 U의 원소 이름은?",
+  "answer": "우라늄"
+ },
+ {
+  "question": "원소 기호 Pt의 원소 이름은?",
+  "answer": "백금"
+ },
+ {
+  "question": "원소 기호 Ni의 원소 이름은?",
+  "answer": "니켈"
+ },
+ {
+  "question": "원소 기호 Ra의 원소 이름은?",
+  "answer": "라듐"
+ },
+ {
+  "question": "원소 기호 Pu의 원소 이름은?",
+  "answer": "플루토늄"
+ },
+ {
+  "question": "원소 기호 Co의 원소 이름은?",
+  "answer": "코발트",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 W의 원소 이름은?",
+  "answer": "텅스텐",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 B의 원소 이름은?",
+  "answer": "붕소",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Be의 원소 이름은?",
+  "answer": "베릴륨",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Sr의 원소 이름은?",
+  "answer": "스트론튬",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Ba의 원소 이름은?",
+  "answer": "바륨",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Bi의 원소 이름은?",
+  "answer": "비스무트",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Cd의 원소 이름은?",
+  "answer": "카드뮴",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Kr의 원소 이름은?",
+  "answer": "크립톤",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Rn의 원소 이름은?",
+  "answer": "라돈",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 As의 원소 이름은?",
+  "answer": "비소",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Se의 원소 이름은?",
+  "answer": "셀레늄",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Sb의 원소 이름은?",
+  "answer": "안티모니",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Ga의 원소 이름은?",
+  "answer": "갈륨",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Rb의 원소 이름은?",
+  "answer": "루비듐",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Cs의 원소 이름은?",
+  "answer": "세슘",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Zr의 원소 이름은?",
+  "answer": "지르코늄",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Pd의 원소 이름은?",
+  "answer": "팔라듐",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Th의 원소 이름은?",
+  "answer": "토륨",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Am의 원소 이름은?",
+  "answer": "아메리슘",
+  "hard": true
+ },
+ {
+  "question": "원소 기호 Cm의 원소 이름은?",
+  "answer": "퀴륨",
+  "hard": true
+ }
+]

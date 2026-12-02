@@ -2,178 +2,84 @@
 <meta charset="UTF-8">
 <title>차누끄투 패치노트</title>
 <style>
-    :root {
-        --primary-color: #bb86fc;
-        --primary-dark: #7c4dff;
-        --accent-color: rgba(187, 134, 252, 0.2);
-        --text-color: #e0e0e0;
-        --bg-color: #1e1e1e;
-        --feature-color: #7cc4f8;
-        --bugfix-color: #ff8a80;
-        --notice-color: #ffd54f;
-    }
+    :root { --text-color: #f2f4f6; --sub: #c3c9d2; --mute: #9aa3af; --line: rgba(168,85,247,0.15); --line-hi: rgba(168,85,247,0.34); --bar: #1a1523; --field: #120e17; --card: #241c30; --hover: rgba(168,85,247,0.1); --active: rgba(168,85,247,0.16); --tag: rgba(168,85,247,0.1); --mark: rgba(236,72,153,0.3); --thumb: #31263f; --new-bg: rgba(236,72,153,0.16); --new-bd: rgba(236,72,153,0.4); --new-fg: #fbcfe8; }
+    html[data-theme="light"] { --text-color: #191f28; --sub: #333d4b; --mute: #6b7684; --line: #e5e8eb; --line-hi: #c9ced6; --bar: #ffffff; --field: #f2f4f6; --card: #ffffff; --hover: rgba(124,58,237,0.07); --active: rgba(124,58,237,0.12); --tag: #f2f4f6; --mark: rgba(236,72,153,0.22); --thumb: #c9ced6; --new-bg: #fce7f3; --new-bd: #f9a8d4; --new-fg: #9d174d; }
+    html[data-theme="original"] { --text-color: #eeeeee; --sub: #cfcfcf; --mute: #9a9a9a; --line: #4a4a4a; --line-hi: #6a6a6a; --bar: #2d2d2d; --field: #232323; --card: #383838; --hover: rgba(124,196,248,0.1); --active: rgba(124,196,248,0.18); --tag: rgba(255,255,255,0.06); --mark: rgba(124,196,248,0.3); --thumb: #555; --new-bg: rgba(124,196,248,0.18); --new-bd: rgba(124,196,248,0.5); --new-fg: #cfe9fc; }
 
     * { box-sizing: border-box; }
-    html {
-        background: transparent;
-    }
+    html, body { background: transparent; }
     body {
         font-family: 'NanumBarunGothic', -apple-system, sans-serif;
-        background: transparent;
         margin: 0;
-        padding: 16px 20px 30px;
+        padding: 16px 20px 28px;
         color: var(--text-color);
         min-height: 100vh;
     }
-
-    /* 상단 유리 툴바: 검색 + 필터 탭 */
     .toolbar {
-        position: sticky;
-        top: 0;
-        z-index: 10;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        align-items: center;
-        justify-content: space-between;
-        background: rgba(30, 30, 30, 0.55);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 14px;
-        padding: 10px 14px;
-        margin-bottom: 20px;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+        position: sticky; top: 0; z-index: 10;
+        display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+        background: var(--bar);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 8px;
+        margin-bottom: 16px;
     }
-
     #searchInput {
-        flex: 1 1 160px;
-        min-width: 140px;
-        background: rgba(255, 255, 255, 0.06);
-        border: 1px solid rgba(255, 255, 255, 0.12);
-        border-radius: 20px;
-        color: #fff;
-        padding: 8px 16px;
+        flex: 1 1 160px; min-width: 140px;
+        background: var(--field);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        color: var(--text-color);
+        padding: 7px 12px;
         font-size: 13px;
         outline: none;
-        transition: 0.25s;
+        transition: border-color 0.15s;
     }
-    #searchInput::placeholder { color: rgba(255,255,255,0.4); }
-    #searchInput:focus {
-        border-color: var(--primary-color);
-        box-shadow: 0 0 10px rgba(187, 134, 252, 0.35);
-        background: rgba(255, 255, 255, 0.1);
-    }
-
-    .tab-bar { display: flex; gap: 6px; flex-wrap: wrap; }
-
+    #searchInput::placeholder { color: var(--mute); }
+    #searchInput:focus { border-color: var(--line-hi); }
+    .tab-bar { display: flex; gap: 4px; flex-wrap: wrap; }
     .tab-btn {
-        background: rgba(255, 255, 255, 0.05);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        color: #aaa;
-        padding: 7px 14px;
+        background: transparent;
+        border: 1px solid transparent;
+        color: var(--sub);
+        padding: 6px 12px;
         cursor: pointer;
-        border-radius: 20px;
+        border-radius: 6px;
         font-size: 12px;
-        backdrop-filter: blur(5px);
-        transition: 0.25s;
+        transition: background-color 0.15s, color 0.15s;
     }
-    .tab-btn:hover { color: #fff; background: rgba(255, 255, 255, 0.1); }
-    .tab-btn.active {
-        background: rgba(187, 134, 252, 0.25);
-        color: #fff;
-        border-color: var(--primary-color);
-        box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
-    }
-
-    /* 글래스모피즘 카드 */
+    .tab-btn:hover { color: var(--text-color); background: var(--hover); }
+    .tab-btn.active { background: var(--active); color: var(--text-color); border-color: var(--line); }
     .update-card {
-        background: rgba(99, 99, 99, 0.3);
-        backdrop-filter: blur(15px);
-        -webkit-backdrop-filter: blur(15px);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        border-radius: 16px;
-        padding: 22px 25px;
-        margin-bottom: 20px;
-        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
-        transition: all 0.3s ease;
-        opacity: 0;
-        transform: translateY(14px);
-        animation: fadeInUp 0.5s ease forwards;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 20px 24px;
+        margin-bottom: 12px;
+        transition: border-color 0.15s;
     }
     .update-card.is-hidden { display: none; }
-
-    .update-card:hover {
-        transform: translateY(-5px);
-        background: rgba(99, 99, 99, 0.4);
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.45);
-    }
-
-    @keyframes fadeInUp {
-        to { opacity: 1; transform: translateY(0); }
-    }
-
+    .update-card:hover { border-color: var(--line-hi); }
     h3.version-title {
-        margin: 0 0 12px;
-        color: #fff;
-        font-size: 1.25em;
-        display: flex;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 8px;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        padding-bottom: 10px;
+        margin: 0 0 12px; color: var(--text-color); font-size: 1.05em; font-weight: 600;
+        display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+        border-bottom: 1px solid var(--line); padding-bottom: 12px;
     }
-
     .tag {
-        padding: 2px 10px;
-        border-radius: 20px;
-        font-size: 0.62em;
-        font-weight: bold;
-        color: #000;
-        letter-spacing: 0.02em;
+        padding: 2px 8px; border: 1px solid var(--line); border-radius: 6px;
+        background: var(--tag); color: var(--sub);
+        font-size: 0.68em; font-weight: 600; letter-spacing: 0.02em;
     }
-    .tag-new {
-        background: var(--primary-color);
-        color: #000;
-        box-shadow: 0 0 10px rgba(187, 134, 252, 0.6);
-    }
-    .tag-feature { background: var(--feature-color); }
-    .tag-bugfix  { background: var(--bugfix-color); }
-    .tag-notice  { background: var(--notice-color); }
-
+    .tag-new { background: var(--new-bg); border-color: var(--new-bd); color: var(--new-fg); }
     ul { margin: 0; padding: 0; }
-    li {
-        list-style: none;
-        margin-bottom: 10px;
-        font-size: 14px;
-        color: rgba(255, 255, 255, 0.85);
-        line-height: 1.6;
-    }
-    li::before {
-        content: '✦';
-        color: var(--primary-color);
-        margin-right: 10px;
-    }
-    li mark {
-        background: rgba(187, 134, 252, 0.35);
-        color: #fff;
-        border-radius: 4px;
-        padding: 0 3px;
-    }
-
-    #noResult {
-        text-align: center;
-        color: rgba(255,255,255,0.5);
-        font-size: 13px;
-        padding: 30px 0;
-        display: none;
-    }
-
+    li { list-style: none; margin-bottom: 8px; font-size: 14px; color: var(--sub); line-height: 1.65; padding-left: 14px; position: relative; }
+    li::before { content: ''; position: absolute; left: 0; top: 0.78em; width: 4px; height: 4px; border-radius: 50%; background: var(--mute); }
+    li mark { background: var(--mark); color: var(--text-color); border-radius: 3px; padding: 0 2px; }
+    #noResult { text-align: center; color: var(--mute); font-size: 13px; padding: 30px 0; display: none; }
     ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-thumb { background: rgba(187,134,252,0.4); border-radius: 10px; }
+    ::-webkit-scrollbar-thumb { background: var(--thumb); border-radius: 4px; }
 </style>
+<script>(function(){try{var o=JSON.parse(localStorage.getItem('kkutu_settings')||'null'),t=o&&(o.th==='light'||o.th==='original'||o.th==='winter')?o.th:'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head>
 <body>
     <div class="toolbar">
@@ -185,8 +91,73 @@
             <button class="tab-btn" data-filter="notice">공지</button>
         </div>
     </div>
-
+        <div id="cardContainer">
+          <div class="update-card" data-types="feature notice">
+            <h3 class="version-title">2.1b [261130]</h3>
+            <ul>
+                <li>12월 4일부터 미국 출국으로 인해 약 2개월간 차누끄투의 직접적인 관리가 어렵게 되었습니다. 해당 기간 동안 '제 2의 끄투'님께서 임시로 서버 운영을 맡아주실 예정입니다. <br>오라클 임시 서버의 사양이 기존보다 낮아 서비스 이용에 다소 불편이 발생할 수 있는 점 양해 부탁드립니다.</li>
+            </ul>
+        </div>
+        <div id="cardContainer">
+          <div class="update-card" data-types="feature notice">
+            <h3 class="version-title">2.0b [261108]</h3>
+            <ul>
+                <li>차누끄투의 UI를 대개편하였습니다.</li>
+                <li>최신 효과음이 출시되었습니다.</li>
+                <li>보조도구 모음이 배율에 따라서 엉뚱하게 표시되던 문제를 고쳤습니다.</li>
+                <li>이제 봇이 전보다 특정 모드에서는 더 똑똑합니다.</li>
+                <li>서버의 안정성을 위해 모든 JS파일을 TypeScript로 리팩토링하였습니다.</li>
+                <li>웹 워커 자동 복구·재연결 체계 구축으로 무중단 운영(가용성)을 확보하고, 비정상 패킷·경제 버그·메모리 고갈 방어 및 세션·경로 보안 강화로 서버 안정성과 무결성을 극대화했습니다.</li>
+            </ul>
+        </div>
+        <div id="cardContainer">
+          <div class="update-card" data-types="feature notice">
+            <h3 class="version-title">1.6b [261002]</h3>
+            <ul>
+                <li>차누끄투에 테마 변경 기능이 추가되었습니다. (다크, 화이트, 오리지널)</li>
+                <li>데이터베이스에 6만 개 정도 단어가 추가 되었습니다. (126만개 → 총 132만개)</li>
+            </ul>
+        </div>
     <div id="cardContainer">
+          <div class="update-card" data-types="feature notice">
+            <h3 class="version-title">1.5b [260930]</h3>
+            <ul>
+                <li>환경설정에 글꼴 변경 기능과 인게임 효과음 변경 기능이 추가되었습니다.</li>
+                <li>그림퀴즈와 스피드퀴즈 게임 모드가 추가되었습니다.</li>
+            </ul>
+        </div>
+    <div id="cardContainer">
+          <div class="update-card" data-types="feature notice">
+            <h3 class="version-title">1.4b [260924]</h3>
+            <ul>
+                <li>명절 브금을 기본으로 설정하였습니다. 즐거운 추석 되시기 바랍니다.</li>
+                <li>효과음 문제로 게임 로딩이 너무 오래 걸리는 버그를 수정하였습니다.</li>
+                <li>전체 모드에서 경험치를 얻게 되는 버그를 수정하였습니다.</li>
+                <li>도움말에서 가독성이 떨어지는 텍스트 부분을 수정하였습니다.</li>
+                <li>이제 회원 계정은 손님 서버에 들어갈 수 있습니다.</li>
+                <li>구글 로그인이 추가되었습니다.</li>
+                <li>단어가 없는 주제를 삭제하였습니다.</li>
+                <li>이제 사전을 선택할 수 있습니다. (우리말샘, 한국어기초사전, 표준국어대사전)</li>
+            </ul>
+        </div>
+    <div id="cardContainer">
+          <div class="update-card" data-types="feature notice">
+            <h3 class="version-title">1.3b [260915]</h3>
+            <ul>
+                <li>신고 기능, 단어 추가 요청 기능이 추가되었습니다.</li>
+                <li>기호 옵션이 추가되었습니다.</li>
+                <li>CSS에서 가독성이 떨어지는 부분을 고쳤습니다.</li>
+                <li>로그인이 한 번에 되지 않는 버그를 고쳤습니다.</li>
+                <li>단어를 쳐도 테마가 나오지 않는 버그를 고쳤습니다. 아직 미지정된 단어는 테마가 표시되지 않습니다.</li>
+            </ul>
+        </div>
+          <div class="update-card" data-types="feature notice">
+            <h3 class="version-title">1.2b [260908]</h3>
+            <ul>
+                <li>데이터베이스 연결문제로 인해 게임이 멈추거나 튕기는 버그를 해결하였습니다.</li>
+                <li>한방단어가 아닌 단어가 한방단어로 판정되는 버그를 해결하였습니다. 혹시 아직도 잔존한다면 아래의 이메일로 제보해주신다면 감사하겠습니다.</li>
+            </ul>
+        </div>
           <div class="update-card" data-types="feature notice">
             <h3 class="version-title">1.1b [260829]</h3>
             <ul>

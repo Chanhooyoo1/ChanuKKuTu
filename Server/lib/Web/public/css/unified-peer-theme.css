@@ -1,0 +1,8 @@
+/* The authority owns all UI layout, colors, avatars and music. */
+html.unified-peer #NewUIOption,
+html.unified-peer #GuestLoginLauncher,
+html.unified-peer .site-ad-slot,
+html.unified-peer #ShopBtn,
+html.unified-peer #DressBtn,
+html.unified-peer #MoveBtn,
+html.unified-peer #MOVEBtn {display:none!important}

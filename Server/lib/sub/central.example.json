@@ -1,0 +1,5 @@
+{
+  "origin": "https://kkutugame.kr",
+  "redirectUri": "https://chanukkutu.kro.kr/connect/callback",
+  "connectionCode": "PUT_THE_SAME_PRIVATE_CODE_ON_BOTH_SERVERS"
+}

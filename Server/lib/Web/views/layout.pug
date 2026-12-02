@@ -32,6 +32,9 @@ html
 			getObject(window.WebSocket, "onmessage");
 			getObject(window, "WebSocket");
 
+		if locals.central
+			script(src='/js/central-compat.js?v=20261119-guest-2')
+
 		block Search
 			meta(name='description', content=LANG['meta_desc'] || L('META_DESC'))
 			meta(name='keywords', content=LANG['meta_keys'] || L('META_KEYS'))

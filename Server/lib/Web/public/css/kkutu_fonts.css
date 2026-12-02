@@ -1,0 +1,76 @@
+/*
+ * 사용자 지정 글꼴 슬롯
+ * ---------------------------------------------------------------
+ * public/media/fonts/ 폴더에 아래 파일명으로 글꼴을 넣으면 자동 적용됩니다.
+ * (확장자는 woff2 / woff / ttf / otf 중 아무거나, 여러 개 있어도 됨)
+ *
+ *   gungsuh.*  → 궁서      gulim.*  → 굴림     batang.* → 바탕
+ *   dotum.*    → 돋움      gothic.* → 고딕     hand.*   → 손글씨
+ *
+ * 파일이 없으면 시스템 글꼴로 대체됩니다.
+ * 드롭다운 표시 이름은 views/kkutu.pug, views/m_kkutu.pug 의 #font-select 에서,
+ * 글꼴 스택은 lib/kkutu/body.js 의 FONT_LIST 에서 바꿀 수 있습니다.
+ */
+@font-face {
+	font-family: 'KF-Gungsuh';
+	font-display: swap;
+	src: url('../media/fonts/gungsuh.woff2') format('woff2'),
+	     url('../media/fonts/gungsuh.woff') format('woff'),
+	     url('../media/fonts/gungsuh.ttf') format('truetype'),
+	     url('../media/fonts/gungsuh.otf') format('opentype');
+}
+@font-face {
+	font-family: 'KF-Gulim';
+	font-display: swap;
+	src: url('../media/fonts/gulim.woff2') format('woff2'),
+	     url('../media/fonts/gulim.woff') format('woff'),
+	     url('../media/fonts/gulim.ttf') format('truetype'),
+	     url('../media/fonts/gulim.otf') format('opentype');
+}
+@font-face {
+	font-family: 'KF-Batang';
+	font-display: swap;
+	src: url('../media/fonts/batang.woff2') format('woff2'),
+	     url('../media/fonts/batang.woff') format('woff'),
+	     url('../media/fonts/batang.ttf') format('truetype'),
+	     url('../media/fonts/batang.otf') format('opentype');
+}
+@font-face {
+	font-family: 'KF-Dotum';
+	font-display: swap;
+	src: url('../media/fonts/dotum.woff2') format('woff2'),
+	     url('../media/fonts/dotum.woff') format('woff'),
+	     url('../media/fonts/dotum.ttf') format('truetype'),
+	     url('../media/fonts/dotum.otf') format('opentype');
+}
+@font-face {
+	font-family: 'KF-Gothic';
+	font-display: swap;
+	src: url('../media/fonts/gothic.woff2') format('woff2'),
+	     url('../media/fonts/gothic.woff') format('woff'),
+	     url('../media/fonts/gothic.ttf') format('truetype'),
+	     url('../media/fonts/gothic.otf') format('opentype');
+}
+@font-face {
+	font-family: 'KF-Hand';
+	font-display: swap;
+	src: url('../media/fonts/hand.woff2') format('woff2'),
+	     url('../media/fonts/hand.woff') format('woff'),
+	     url('../media/fonts/hand.ttf') format('truetype'),
+	     url('../media/fonts/hand.otf') format('opentype');
+}
+
+/*
+ * 글자 크기(--kkutu-fs) / 굵게(body.font-bold)
+ * 설정창에서 바꾸면 JS가 값을 넣어 줍니다. 크기는 채팅·입력창·유저/방 목록·게임 내 이름에 적용됩니다.
+ * 적용 대상을 늘리려면 아래 선택자에 추가하세요. (기준 크기는 원래 CSS의 값)
+ */
+.chat-body, .chat-head { font-size: calc(1em * var(--kkutu-fs, 1)) !important; }
+.chat-stamp { font-size: calc(11px * var(--kkutu-fs, 1)) !important; }
+#Talk { font-size: calc(13.3333px * var(--kkutu-fs, 1)) !important; }
+.users-name { font-size: calc(13px * var(--kkutu-fs, 1)) !important; }
+.rooms-title { font-size: calc(16px * var(--kkutu-fs, 1)) !important; }
+.room-user-title, .room-user-name { font-size: calc(15px * var(--kkutu-fs, 1)) !important; }
+.game-user-name { font-size: calc(15px * var(--kkutu-fs, 1)) !important; }
+
+body.font-bold, body.font-bold *:not(.fa) { font-weight: bold !important; }
